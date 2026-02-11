@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eaf2ff, #f7fbff);
+  color: #1f2937;
+}
+
+/* CARD CONTAINER */
+.container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADINGS */
+h1 {
+  font-size: 32px;
+  color: #0b5ed7;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 26px;
+  color: #0b5ed7;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 15px;
+  color: #6b7280;
+}
